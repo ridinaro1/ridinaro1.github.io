@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#00BBFF"/>
+  <rect x="0" y="300" width="600" height="100" fill="#008000"/>
+  <!-- House 1 -->
+  <rect x="350" y="220" width="150" height="110" fill="#008080"/>
+  <polygon points="350,220 425,140 500,220" fill="#800080"/>
+  <!-- House 2 -->
+  <rect x="100" y="220" width="150" height="110" fill="#ff99cc"/>
+  <polygon points="100,220 175,140 250,220" fill="#ff9966"/>
+  <!-- Driveways -->
+  <rect x="120" y="300" width="110" height="80" fill="#A9A9A9"/>
+  <rect x="370" y="300" width="110" height="80" fill="#A9A9A9"/>
+  <!-- Sun -->
+  <circle cx="500" cy="80" r="40" fill="#FFFF00"/>
+  <!-- Stop sign -->
+  <polygon points="50,220 65,200 95,200 110,220 95,240 65,240" fill="#FF0000"/>
+  <rect x="80" y="240" width="10" height="60" fill="#808080"/>
+</svg>
